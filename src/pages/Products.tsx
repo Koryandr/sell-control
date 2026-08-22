@@ -99,13 +99,13 @@ const Products = () => {
     );
     const changeModalContent = (
         <div>
-            <h2>Вы действительно хотите редактировать товар "{productName}"?</h2>
+            <h2>Редактирование товара "{productName}"?</h2>
             <input type="text" value={changeName} onChange={event => {setChangeName(event.target.value)}} placeholder="Названия товара"/><br/>
             <input type="number" value={changeQuantity} onChange={event => {setChangeQuantity(event.target.value)}} placeholder="Количество"/><br/>
             <button onClick={confirmSave}>Сохранить</button>
             <button onClick={closeChangeModal}>Отмена</button>
         </div>
-    )
+    );
 
     return(
         <>

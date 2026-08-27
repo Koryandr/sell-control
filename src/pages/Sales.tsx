@@ -64,6 +64,18 @@ const Sales = () => {
     }
 
     const confirmSave = () => {
+        if (changeName.trim() === "") {
+            return;
+        }
+
+        if (Number(changeSum) <= 0) {
+            return;
+        }
+
+        if (changeDate.trim() === ""){
+            return;
+        }
+
         setSales(sales.map(sale => {
             if (sale.id === idChange) {
                 return {
@@ -81,6 +93,18 @@ const Sales = () => {
     }
 
     const handleAdd = () => {
+        if (inputValue.trim() === "") {
+            return;
+        }
+
+        if (Number(sum) <= 0) {
+            return;
+        }
+
+        if (date.trim() === ""){
+            return;
+        }
+
         setSales([{
             id: sales.length + 1,
             name: inputValue,

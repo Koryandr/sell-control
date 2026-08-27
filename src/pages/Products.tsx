@@ -58,6 +58,14 @@ const Products = () => {
         closeDeleteModal();
     }
     const confirmSave = () =>{
+        if (changeName.trim() === "") {
+            return;
+        }
+
+        if (Number(changeQuantity) <= 0) {
+            return;
+        }
+
         setProducts(products.map(product =>{
             if(product.id === idChange){
                 return{
@@ -71,7 +79,15 @@ const Products = () => {
         closeChangeModal();
     }
 
-    const handleAdd = () =>{
+    const handleAdd = () => {
+        if (inputValue.trim() === "") {
+            return;
+        }
+
+        if (Number(quantity) <= 0) {
+            return;
+        }
+
         setProducts([{
             id: products.length + 1,
             name: inputValue,

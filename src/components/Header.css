@@ -6,6 +6,16 @@
     padding: 10px 50px;
 }
 
+.Head .main-text::before {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+    background: url("../assets/logo-cube.svg") center / contain no-repeat;
+    content: "";
+    vertical-align: middle;
+}
+
 .user-settings {
     display: flex;
     gap: 30px;

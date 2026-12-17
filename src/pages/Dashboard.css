@@ -1,36 +1,40 @@
-.main-widgets{
-    display: flex;
+.main-widgets {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     justify-content: center;
-    align-items: center;
-    gap: 100px;
-    padding: 10px 100px;
+    align-items: stretch;
+    gap: 18px;
+    padding: 10px 0 16px;
 }
 
-.stock-balance{
-    border: 1px solid black;
-    padding: 10px 20px;
-    border-radius: 5%;
+.stock-balance,
+.sales-volume,
+.total-sales {
+    min-width: 0;
+    padding: 22px 24px;
+    border: 0;
+    border-radius: 11px;
 }
 
-.sales-volume{
-    border: 1px solid black;
-    padding: 10px 40px;
-    border-radius: 5%;
+.statistics-table {
+    display: block;
+    padding: 16px 0 0;
 }
 
-.total-sales{
-    border: 1px solid black;
-    padding: 60px 40px;
-    border-radius: 5%;
-}
-
-.statistics-table{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 30px 100px;
-}
-
-.main-text{
+.main-text {
     text-align: center;
+}
+
+@media (max-width: 700px) {
+    .main-widgets {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding-right: 0;
+        padding-left: 0;
+    }
+
+    .statistics-table {
+        overflow-x: auto;
+        padding-top: 12px;
+    }
 }
